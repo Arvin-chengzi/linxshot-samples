@@ -1,6 +1,6 @@
 # Linxshot sample captures
 
-Ten `.lxshot` captures of English Wikipedia pages, made with [Linxshot](https://linxshot.com) Pro, for trying the Linxshot plugins for [Eagle](https://eagle.cool) and [Obsidian](https://obsidian.md) without the browser extension.
+Ten `.lxshot` captures of English Wikipedia pages, made with [Linxshot](https://linxshot.com) Pro, for trying the Linxshot plugin for [Eagle](https://eagle.cool) without the browser extension.
 
 **Download:** [linxshot-sample-captures.zip](https://github.com/Arvin-chengzi/linxshot-samples/releases/latest/download/linxshot-sample-captures.zip) (10.9 MB)
 
@@ -12,8 +12,7 @@ The pages link to each other (World Wide Web, Hypertext, Tim Berners-Lee, …), 
 
 ## Use them
 
-- **Eagle:** install the Linxshot plugin, then drag the `.lxshot` files into a library and double-click one.
-- **Obsidian:** install the Linxshot plugin, then put the files in your vault and open one.
+Install the Linxshot plugin in Eagle, then drag the `.lxshot` files into a library and double-click one.
 
 ## License
 
