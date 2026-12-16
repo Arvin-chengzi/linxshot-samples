@@ -17,3 +17,7 @@ Install the Linxshot plugin in Eagle, then drag the `.lxshot` files into a libra
 ## License
 
 The page content is from [Wikipedia](https://en.wikipedia.org), available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Each capture keeps its source address. The captures are shared under the same license.
+
+## Images
+
+`images/eagle/` holds the screenshots shown in the plugin's description in the Eagle plugin center.
